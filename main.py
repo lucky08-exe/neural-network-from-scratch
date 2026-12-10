@@ -2,6 +2,7 @@ import numpy as np
 import pandas as pd
 
 # hi
+# hello there
 data = pd.read_csv("train.csv")
 data_train = np.array(data)
 m, n = data.shape
