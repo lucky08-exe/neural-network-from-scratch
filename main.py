@@ -1,8 +1,6 @@
 import numpy as np
 import pandas as pd
 
-# hi
-# hello there
 data = pd.read_csv("train.csv")
 data_train = np.array(data)
 m, n = data.shape
@@ -18,7 +16,7 @@ print(X_train.shape)
 def init_params():
     W1 = np.random.randn(10, 784)
     b1 = np.random.randn(10, 1)
-    W2 = np.random.randn(10, 784)
+    W2 = np.random.randn(10, 10)
     b2 = np.random.randn(10, 1)
     return W1, b1, W2, b2
 
@@ -37,3 +35,4 @@ def forward_pass(W1, b1, W2, b2, X):
     Z2 = W2.dot(A1) + b2
     A2 = softmax(Z2)
     return Z1, A1, Z2, A2
+
