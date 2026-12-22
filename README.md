@@ -140,21 +140,21 @@ These individual examples make it possible to inspect a model's successes and mi
 ## Files
 
 - `data.py` — loads the CSV, shuffles and splits the data, normalizes pixels, and defines ReLU and Softmax.
-- `train.py` (or your training script) — initializes parameters, performs forward propagation, calculates accuracy, trains mini-batches, and evaluates the held-out dev set.
+- `main.py` — initializes parameters, performs forward propagation, calculates accuracy, trains mini-batches, and evaluates the held-out dev set.
 
 ## Requirements
 
-- Python 3
-- NumPy
-- pandas
+- Python `>=3.12`
+- [uv](https://docs.astral.sh/uv/) (manages `numpy` and `pandas` via `pyproject.toml` and `uv.lock`)
 
-Install dependencies:
+Install dependencies and run:
 
 ```bash
-pip install numpy pandas
+uv sync
+uv run main.py
 ```
 
-Place `train.csv` beside `data.py`, then run your training script.
+Place `train.csv` beside `data.py` before running.
 
 ## What this project demonstrates
 
